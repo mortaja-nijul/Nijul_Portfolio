@@ -1,14 +1,43 @@
 # Mortaja Nijul — Personal Portfolio
-Five linked pages, original HTML/CSS/JavaScript, no external framework or template.
 
-## Run
-Extract the ZIP and open index.html in a browser. For a local server, run `python -m http.server 8000` inside this folder and open http://localhost:8000. No installation or build is required.
+**Live site: [nijul.vercel.app](https://nijul.vercel.app)**
+
+A five-page personal portfolio written in plain HTML, CSS and JavaScript, with no framework or template.
 
 ## Pages
-Home (index.html), About (about.html), Projects (projects.html), Research (research.html), Contact (contact.html). Shared CSS and JS are in assets/.
 
-## Contact
-The form uses built-in HTML validation and JavaScript to prepare a mailto draft. It does not store or automatically send messages. An email client is necessary.
+| Page | File |
+|---|---|
+| Home | `index.html` |
+| About | `about.html` |
+| Projects | `projects.html` |
+| Research | `research.html` |
+| Contact | `contact.html` |
 
-## Before submission
-Review and personalize content, confirm skills and research details, and take your own screenshots in Chrome and Firefox. Test the links, project filters, mobile menu, theme and form. Only report browser tests you actually performed. The full street address is intentionally omitted for privacy. To publish, create a new GitHub repository, upload these files at its root, and enable GitHub Pages from the main branch/root folder in Settings > Pages. No portfolio has been published yet.
+Shared styles and scripts are in `assets/`.
+
+## Features
+
+- Responsive layout with a mobile menu
+- Light and dark theme toggle
+- Project filters
+- Contact form with built-in validation that opens a ready-made email draft (no data is stored)
+- Skip link and labelled controls for keyboard and screen-reader users
+
+## Run locally
+
+No build step is needed. Open `index.html` in a browser, or start a local server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Deployment
+
+Hosted on Vercel at [nijul.vercel.app](https://nijul.vercel.app).
+
+## Author
+
+[Khandokar Mortaja Nijul](https://github.com/mortaja-nijul) · Daffodil International University
