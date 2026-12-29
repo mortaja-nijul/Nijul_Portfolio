@@ -2,3 +2,11 @@
 
 /* Emerald and warm ivory palette */
 body.dark .btn:not(.secondary){color:#10271e} .portrait{border-color:var(--line)}
+
+/* Project pictures */
+.shot{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:left top;border-bottom:1px solid var(--line)}
+.project:not(.wide){display:flex;flex-direction:column}.project[hidden]{display:none}.project .projectbody{flex:1;display:flex;flex-direction:column}.project .actions{margin:auto 0 0;padding-top:20px}
+.wide .projectbody{justify-content:center}.wide .actions{margin-top:0}
+.chips{display:flex;gap:7px;flex-wrap:wrap}.chips span{background:var(--soft);color:var(--ink);border-radius:30px;padding:3px 11px;font-size:12px}
+.wide{grid-column:1/-1;display:grid;grid-template-columns:1.35fr 1fr;align-items:stretch}.wide .shot{height:100%;aspect-ratio:auto;min-height:330px;border-bottom:0;border-right:1px solid var(--line)}
+@media(max-width:800px){.wide{grid-template-columns:1fr}.wide .shot{height:auto;min-height:0;aspect-ratio:5/3;border-right:0;border-bottom:1px solid var(--line)}}
