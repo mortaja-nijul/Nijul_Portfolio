@@ -22,15 +22,15 @@ A five-page website in plain HTML, CSS and JavaScript. No framework, no template
 |---|---|
 | ![Projects page with filters](docs/projects.png) | ![Home page in dark colours](docs/dark.png) |
 
-<p align="center"><img src="docs/phone.png" width="26%" alt="Home page on a phone"></p>
+<p align="center"><img src="docs/phone.png" width="26%" alt="Projects page on a phone"></p>
 
 ## Pages
 
 | Page | What is there |
 |---|---|
-| [Home](index.html) | Who I am and what I work on |
+| [Home](index.html) | Who I am, my latest project and what I work on |
 | [About](about.html) | Background, interests and education |
-| [Projects](projects.html) | Selected work, with filters |
+| [Projects](projects.html) | Projects with pictures, live demos and code, and filters |
 | [Research](research.html) | My final-year research on Bangla sentiment |
 | [Contact](contact.html) | A form and my links |
 
@@ -40,7 +40,7 @@ A five-page website in plain HTML, CSS and JavaScript. No framework, no template
 |---|---|
 | **Every screen size** | A menu button appears on a phone |
 | **Light and dark** | One button, and the choice is kept |
-| **Project filters** | Applications, networks or databases |
+| **Project filters** | Applications, graphics, networks or databases |
 | **Contact form** | It checks what you wrote, then opens a ready email. Nothing is stored |
 | **Keyboard and screen readers** | A skip link and a name for every control |
 
@@ -52,6 +52,7 @@ A five-page website in plain HTML, CSS and JavaScript. No framework, no template
 ├── assets/
 │   ├── style.css           # all colours, sizes and layouts
 │   ├── main.js             # menu, theme, filters and the form
+│   ├── projects/           # pictures of the projects
 │   └── profile.jpg
 └── docs/                   # pictures for this page
 ```
