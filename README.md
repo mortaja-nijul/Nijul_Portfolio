@@ -72,3 +72,9 @@ You can also just open `index.html`. Vercel puts every change on `main` online.
 **Khandokar Mortaja Nijul**, Computer Science and Engineering, Daffodil International University
 
 [Portfolio](https://nijul.vercel.app) · [GitHub](https://github.com/mortaja-nijul) · [LinkedIn](https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba)
+
+## License
+
+The code (HTML, CSS and JavaScript) is under the [MIT License](LICENSE) © 2026 Khandokar Mortaja Nijul.
+
+My photo, my biography, the text about my research and the pictures of my projects are not included. Please do not reuse them without asking me.
