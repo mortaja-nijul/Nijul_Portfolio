@@ -41,6 +41,7 @@ A five-page website in plain HTML, CSS and JavaScript. No framework, no template
 | **Every screen size** | A menu button appears on a phone |
 | **Light and dark** | One button, and the choice is kept |
 | **Project filters** | Applications, graphics, networks or databases |
+| **Download CV** | A button on the home page saves my one-page CV |
 | **Contact form** | It checks what you wrote, then opens a ready email. Nothing is stored |
 | **Keyboard and screen readers** | A skip link and a name for every control |
 
@@ -53,6 +54,7 @@ A five-page website in plain HTML, CSS and JavaScript. No framework, no template
 │   ├── style.css           # all colours, sizes and layouts
 │   ├── main.js             # menu, theme, filters and the form
 │   ├── projects/           # pictures of the projects
+│   ├── Nijul_CV.pdf        # my CV, opened by the button on the home page
 │   └── profile.jpg
 └── docs/                   # pictures for this page
 ```
