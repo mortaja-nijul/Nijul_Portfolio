@@ -28,7 +28,7 @@ A five-page website in plain HTML, CSS and JavaScript. No framework, no template
 
 | Page | What is there |
 |---|---|
-| [Home](index.html) | Who I am, my latest project and what I work on |
+| [Home](index.html) | Who I am, my main project and what I work on |
 | [About](about.html) | Background, interests and education |
 | [Projects](projects.html) | Projects with pictures, live demos and code, and filters |
 | [Research](research.html) | My final-year research on Bangla sentiment |
