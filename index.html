@@ -1,1 +1,190 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Personal portfolio of Khandokar Mortaja Nijul, CSE graduate of Daffodil International University."><meta property="og:title" content="Khandokar Mortaja Nijul"><meta property="og:description" content="CSE graduate. Web applications, 3D and Bangla language research."><meta property="og:image" content="https://nijul.vercel.app/assets/projects/bank.webp"><meta property="og:url" content="https://nijul.vercel.app"><title>Home | Mortaja Nijul</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css"><script defer src="assets/main.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header><div class="nav wrap"><a class="brand" href="index.html"><span>MN<span class="dot">.</span></span><small>PORTFOLIO / 2026</small></a><button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button><nav id="navlinks" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html" >About</a><a href="projects.html" >Projects</a><a href="research.html" >Research</a><a href="contact.html" >Contact</a></nav><button class="theme" aria-label="Toggle color theme">◐</button></div></header><main id="main" class="wrap"><section class="hero"><div><div class="eyebrow"><span class="status"></span> CSE GRADUATE · DIU</div><p class="hello">Hello, I’m</p><h1>Khandokar<br>Mortaja <em>Nijul.</em></h1><p class="lead">Exploring software development, artificial intelligence and computer networks to build meaningful digital solutions.</p><div class="actions"><a class="btn" href="projects.html">Explore my work <span>↗</span></a><a class="btn secondary" href="assets/Nijul_CV.pdf" download="Khandokar_Mortaja_Nijul_CV.pdf">Download CV <span>↓</span></a><a class="btn secondary" href="contact.html">Get in touch</a></div><div class="micro">BASED IN DHAKA, BANGLADESH <span>•</span> BATCH 231</div></div><figure class="portrait"><img src="assets/profile.jpg" alt="Professional portrait of Khandokar Mortaja Nijul"><figcaption><span>KHANDOKAR MORTAJA NIJUL</span><small>Computer Science & Engineering</small></figcaption></figure></section><section class="strip"><div><strong>01</strong><span>Degree completed<br>B.Sc. in CSE</span></div><div><strong>07</strong><span>Projects with code<br>Web, testing, AI and 3D</span></div><div><strong>01</strong><span>Ongoing research<br>NLP</span></div></section><section class="section"><div class="sectionhead"><div><div class="eyebrow">FEATURED PROJECT</div><h2>Bank of North Bengal.</h2></div><a href="projects.html">All projects ↗</a></div><article class="card project wide"><img class="shot" src="assets/projects/bank.webp" alt="Customer home page of the bank with balance, spending and latest activity"><div class="projectbody"><p>A full bank management system with nine roles, each limited to its own work. Built with React, Node.js and PostgreSQL, and covered by 149 tests.</p><div class="actions"><a class="btn" href="https://bank-of-north-bengal.vercel.app">Try the live demo ↗</a><a class="btn secondary" href="https://github.com/mortaja-nijul/bank-management-system">Source code ↗</a></div></div></article></section><section class="section"><div class="sectionhead"><div><div class="eyebrow">AREAS OF INTEREST</div><h2>What I do.</h2></div><a href="about.html">More about me ↗</a></div><div class="grid"><article class="card"><span class="symbol">&lt;/&gt;</span><h3>Software development</h3><p>Building practical applications and exploring web and database technologies.</p></article><article class="card"><span class="symbol">✳</span><h3>Artificial intelligence</h3><p>Studying natural language processing and transformer model evaluation.</p></article><article class="card"><span class="symbol">◎</span><h3>Computer networks</h3><p>Exploring network design and simulation through academic projects.</p></article></div></section><section class="banner"><div><div class="eyebrow">CURRENT RESEARCH</div><h2>Understanding Bangla sentiment across domains.</h2></div><a class="btn secondary" href="research.html">Research details ↗</a></section></main><footer><div class="wrap foot"><span>© 2026 Khandokar Mortaja Nijul</span><span><a href="https://github.com/mortaja-nijul">GitHub ↗</a> · <a href="https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba">LinkedIn ↗</a> · <a href="contact.html">Contact</a></span></div></footer></body></html>
+<!DOCTYPE html>
+<html lang="en" class="aqua">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khandokar Mortaja Nijul</title>
+<meta name="description" content="Portfolio of Khandokar Mortaja Nijul, CSE graduate of Daffodil International University: web applications, software testing and Bangla language research.">
+<meta property="og:title" content="Khandokar Mortaja Nijul">
+<meta property="og:description" content="Web applications, software testing and Bangla language research.">
+<meta property="og:image" content="https://nijul.vercel.app/assets/projects/bank.webp">
+<meta property="og:url" content="https://nijul.vercel.app">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/bangla.js"></script>
+<script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="assets/avatar.webp" width="40" height="40" alt="">Mortaja Nijul</a>
+    <nav id="menu" aria-label="Main"><a href="#home">About</a><a href="#journey">Journey</a><a href="#work">Work</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <div class="tools">
+      <button class="icon" id="find" aria-label="Search (Ctrl K)" title="Search (Ctrl K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="bn" aria-pressed="false" lang="bn">বাং</button></div>
+      <button class="icon" id="theme" aria-label="Light colours" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
+      <button class="icon" id="look" aria-label="Site colours" title="Site colours" aria-expanded="false" aria-controls="looks"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg></button>
+      <div id="looks" class="looks" role="group" aria-label="Site colours" hidden><button data-c="aqua" aria-pressed="true"><i style="--a:#62dcef;--b:#78a9ff"></i>Aqua and blue</button><button data-c="" aria-pressed="false"><i style="--a:#6ee7ab;--b:#f0c668"></i>Green and gold</button><button data-c="blue" aria-pressed="false"><i style="--a:#8ab8ff;--b:#ffb26b"></i>Blue and orange</button><button data-c="violet" aria-pressed="false"><i style="--a:#bda6ff;--b:#ff9ec4"></i>Violet and pink</button><button data-c="red" aria-pressed="false"><i style="--a:#ffa38f;--b:#ffd27a"></i>Coral and sand</button></div>
+      <a class="btn small" href="assets/Nijul_CV.pdf" download="Khandokar_Mortaja_Nijul_CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download CV</a>
+      <button class="icon" id="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section id="home">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="open">Open to work</p>
+        <h1>Khandokar Mortaja Nijul</h1>
+        <p class="role"><span class="sr">Web development, software testing and Bangla language research</span><span id="typed" aria-hidden="true">Web development</span></p>
+        <p class="lead">I build web applications and the tests that check them, and I study how well language models understand Bangla.</p>
+        <p class="where">B.Sc. in CSE, Daffodil International University <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c5-5 7-8 7-11a7 7 0 0 0-14 0c0 3 2 6 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Dhaka, Bangladesh</span></p>
+        <div class="acts"><a class="btn" href="#work">See my work<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn line" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Contact me</a><a class="btn line cv" href="assets/Nijul_CV.pdf" download="Khandokar_Mortaja_Nijul_CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download CV</a></div>
+      </div>
+      <div class="me"><img src="assets/portrait.webp" width="1086" height="1388" alt="Khandokar Mortaja Nijul in a navy suit"></div>
+    </div>
+    <dl class="glass stats"><div><dt>5</dt><dd>Live projects</dd></div><div><dt>7</dt><dd>Projects with code</dd></div><div><dt>6,073</dt><dd>Bangla comments collected</dd></div><div><dt>Dec 2026</dt><dd>Graduated</dd></div></dl>
+    <div class="three">
+      <div class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg><div><h2>Web applications</h2><p>Full projects with React, Node.js and PostgreSQL, online and open to try.</p></div></div>
+      <div class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v4l4 11a2 2 0 0 1-2 3H7a2 2 0 0 1-2-3L9 7V3zM7.500 14h9"/></svg><div><h2>Software testing</h2><p>Test cases, bug tracking and robots that check a site every night.</p></div></div>
+      <div class="glass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.500 3v2M11 5c-1 4-3 6.500-7 8.500M6 8c1.500 3 3.500 4.500 6 5.500M12 21l4.500-10L21 21M13.600 17.500h5.800"/></svg><div><h2>Bangla language AI</h2><p>Research on sentiment, and a detector for scam messages.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="head"><h2>Education and research</h2><p>From Naogaon to a degree in Dhaka.</p></div>
+    <div class="side">
+      <aside class="glass"><h3>Looking for</h3><p>My first full-time job in software, web development or software testing, with a team I can learn from.</p><a class="btn line small" href="#contact">Contact me</a></aside>
+      <ol class="path">
+      <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4L2 9l10 5 10-5-10-5zM6 11v5c3 3 9 3 12 0v-5"/></svg></span><div class="glass"><p class="meta"><time>Dec 2026</time><span>Daffodil International University</span></p><h3>B.Sc. in Computer Science and Engineering</h3><p>Completed my degree, with projects in web development, software testing and 3D graphics.</p></div></li>
+      <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.500 3v2M11 5c-1 4-3 6.500-7 8.500M6 8c1.500 3 3.500 4.500 6 5.500M12 21l4.500-10L21 21M13.600 17.500h5.800"/></svg></span><div class="glass"><p class="meta"><time>Jan to Dec 2026</time><span>Final-year research</span></p><h3>Undergraduate researcher, Bangla NLP</h3><p>Built a dataset of 6,073 comments with a teammate and compared four language models.</p></div></li>
+      <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4 4 0 0 1 0-8 6 6 0 0 1 11.500 1.500A3.300 3.300 0 0 1 18 18H7z"/></svg></span><div class="glass"><p class="meta"><time>Apr 2025</time><span>AWS Academy</span></p><h3>Cloud Foundations certificate</h3><p>A 20-hour course on the basics of cloud computing.</p></div></li>
+      <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 20h8"/></svg></span><div class="glass"><p class="meta"><time>Spring 2023</time><span>Daffodil International University</span></p><h3>Finalist, DIU Take-Off Programming Contest</h3><p>Also competed in the DIU Unlock the Algorithm Contest.</p></div></li>
+      <li><span class="node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1V5zM12 6v14"/></svg></span><div class="glass"><p class="meta"><time>2019 and 2021</time><span>Naogaon</span></p><h3>SSC and HSC, Science</h3><p>GPA 5.00 in both, from Naogaon K.D. Govt. High School and Naogaon Govt. College.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="head"><h2>Projects</h2><div class="glass filters" role="group" aria-label="Filter projects"><button data-f="all" aria-pressed="true">All <small>7</small></button><button data-f="web" aria-pressed="false">Applications <small>4</small></button><button data-f="test" aria-pressed="false">Testing <small>2</small></button><button data-f="ai" aria-pressed="false">Machine learning <small>1</small></button><button data-f="gfx" aria-pressed="false">3D and graphics <small>2</small></button></div></div>
+    <div class="grid" id="grid">
+      <article class="glass proj wide" data-cat="web">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>bank-of-north-bengal.vercel.app</span></div><img src="assets/projects/bank.webp" alt="Customer home page of the bank with balance, spending and latest activity"></div>
+        <div class="info"><p class="kind">Full-stack web app</p><h3>Bank of North Bengal</h3><p class="sub">Bank management system</p><p>A bank planned around real problems in Bangladeshi banks. Nine roles each see only their own work, and large actions need a second person.</p>
+        <ul class="chips"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express.js</li><li>PostgreSQL</li></ul>
+        <div class="plinks"><button data-p="bank"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c4-8 16-8 20 0-4 8-16 8-20 0z"/><circle cx="12" cy="12" r="3"/></svg>Details</button><a href="https://bank-of-north-bengal.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 6-5 12 0 18 5-6 5-12 0-18z"/></svg>Live demo</a><a href="https://github.com/mortaja-nijul/bank-management-system"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+      <article class="glass proj" data-cat="web test">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>jonaki-code.vercel.app</span></div><img src="assets/projects/jonaki.webp" alt="Jonaki home page with open bugs shown as fireflies" loading="lazy"></div>
+        <div class="info"><p class="kind">Web app and testing</p><h3>Jonaki</h3><p class="sub">Bug tracking and test management</p><p>Six roles take a bug from found to really fixed. Nobody can close their own fix, and a release check says if the software is ready.</p>
+        <ul class="chips"><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
+        <div class="plinks"><button data-p="jonaki"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c4-8 16-8 20 0-4 8-16 8-20 0z"/><circle cx="12" cy="12" r="3"/></svg>Details</button><a href="https://jonaki-code.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 6-5 12 0 18 5-6 5-12 0-18z"/></svg>Live demo</a><a href="https://github.com/mortaja-nijul/jonaki-bug-tracker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+      <article class="glass proj" data-cat="test">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>mortaja-nijul.github.io/nikhut-robot-tester</span></div><img src="assets/projects/nikhut.webp" alt="Timeline of a test run with three robots, drawn like a loom" loading="lazy"></div>
+        <div class="info"><p class="kind">Test automation</p><h3>Nikhut</h3><p class="sub">Robot that tests my websites</p><p>It uses the bank and Jonaki like a real person every night, and proves its tests work by finding bugs put in on purpose.</p>
+        <ul class="chips"><li>Playwright</li><li>TypeScript</li><li>axe-core</li><li>GitHub Actions</li></ul>
+        <div class="plinks"><button data-p="nikhut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c4-8 16-8 20 0-4 8-16 8-20 0z"/><circle cx="12" cy="12" r="3"/></svg>Details</button><a href="https://mortaja-nijul.github.io/nikhut-robot-tester/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 6-5 12 0 18 5-6 5-12 0-18z"/></svg>Live results</a><a href="https://github.com/mortaja-nijul/nikhut-robot-tester"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+      <article class="glass proj" data-cat="ai">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>scam-sms-shield.vercel.app</span></div><img src="assets/projects/scam-shield.webp" alt="A fake bank message marked as likely a scam, with the reasons" loading="lazy"></div>
+        <div class="info"><p class="kind">Machine learning</p><h3>Scam SMS Shield</h3><p class="sub">Scam message detector for Bangladesh</p><p>Paste an SMS in Bangla, Banglish or English. It gives a risk score and shows the words that gave the scam away.</p>
+        <ul class="chips"><li>Python</li><li>FastAPI</li><li>scikit-learn</li><li>Next.js</li></ul>
+        <div class="plinks"><button data-p="scam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c4-8 16-8 20 0-4 8-16 8-20 0z"/><circle cx="12" cy="12" r="3"/></svg>Details</button><a href="https://scam-sms-shield.vercel.app"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 6-5 12 0 18 5-6 5-12 0-18z"/></svg>Live demo</a><a href="https://github.com/mortaja-nijul/scam-sms-shield"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+      <article class="glass proj" data-cat="web gfx">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>exoplanet-builder-zeta.vercel.app</span></div><img src="assets/projects/exoplanet.webp" alt="An Earth-like 3D planet beside its habitability score of 98" loading="lazy"></div>
+        <div class="info"><p class="kind">3D web app</p><h3>Exoplanet Builder</h3><p class="sub">3D museum exhibit in the browser</p><p>Change the star, the air and the size of a planet and see at once if life could survive there.</p>
+        <ul class="chips"><li>React</li><li>TypeScript</li><li>Three.js</li></ul>
+        <div class="plinks"><button data-p="exo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c4-8 16-8 20 0-4 8-16 8-20 0z"/><circle cx="12" cy="12" r="3"/></svg>Details</button><a href="https://exoplanet-builder-zeta.vercel.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 6-5 12 0 18 5-6 5-12 0-18z"/></svg>Live demo</a><a href="https://github.com/mortaja-nijul/Exoplanet-Builder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+      <article class="glass proj" data-cat="gfx">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>github.com/mortaja-nijul</span></div><img src="assets/projects/jungle.webp" alt="A drawn jungle with trees, a bear, a boy and a river" loading="lazy"></div>
+        <div class="info"><p class="kind">Computer graphics</p><h3>The Jungle Book in 2D</h3><p class="sub">A moving jungle drawn by code</p><p>Day, night and rain in one living scene, with line and circle algorithms written by hand.</p>
+        <ul class="chips"><li>C++</li><li>OpenGL</li><li>GLUT</li></ul>
+        <div class="plinks"><a href="https://github.com/mortaja-nijul/jungle-book-2d-opengl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+      <article class="glass proj" data-cat="web java">
+        <div class="frame"><div class="chrome"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>github.com/mortaja-nijul</span></div><img src="assets/projects/rmg.webp" alt="The RMG program in a terminal while taking an order" loading="lazy"></div>
+        <div class="info"><p class="kind">Java program</p><h3>RMG Management System</h3><p class="sub">Stock and orders for a garments business</p><p>Stock goes down with every order and comes back when an order is cancelled.</p>
+        <ul class="chips"><li>Java</li><li>Maven</li><li>OOP</li></ul>
+        <div class="plinks"><a href="https://github.com/mortaja-nijul/rmg-management-system"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Source code</a></div></div>
+      </article>
+    </div>
+    <p class="course"><b>Earlier coursework:</b> School Management System (network simulation), Library Management (Java) and Hotel Database (relational database).</p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="head"><h2>Research</h2><p>Which language model understands the feeling in a Bangla comment best?</p></div>
+    <div class="glass res">
+      <div>
+        <p>A teammate and I collected 6,073 Bangla comments from news, reviews and social media. We trained four language models over 36 runs, and tested them on kinds of text they had not seen.</p>
+        <ul class="chips"><li>BanglaBERT</li><li>mBERT</li><li>XLM-R</li><li>DistilBERT</li></ul>
+        <p class="paper"><b>Paper in preparation.</b> R. A. Fardin and K. M. Nijul, “A Systematic Evaluation of Cross-Domain Robustness and Efficiency–Performance Trade-offs of Monolingual and Multilingual Transformer Models for Bangla Sentiment Analysis.”</p>
+      </div>
+      <figure>
+        <figcaption>BanglaBERT did best, and lost only a little on new kinds of text</figcaption>
+        <div class="barrow"><span>Text it was trained on</span><i style="--w:76.1%"><b>0.761</b></i></div>
+        <div class="barrow"><span>Kinds of text it had not seen</span><i class="alt" style="--w:71.9%"><b>0.719</b></i></div>
+        <small>Macro-F1 score, where 1 is perfect.</small>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="head"><h2>Skills</h2><p>The tools I used in the projects above.</p></div>
+    <div class="side">
+      <aside class="glass"><h3>Languages</h3><p>Bangla (native)<br>English (proficient)</p><a class="btn small" href="assets/Nijul_CV.pdf" download="Khandokar_Mortaja_Nijul_CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download CV</a></aside>
+      <div class="tiles">
+      <div class="glass"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Programming</h3><ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>Java</li><li>C++</li><li>SQL</li></ul></div>
+      <div class="glass"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>Frontend</h3><ul class="chips"><li>React</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Three.js</li><li>Vite</li></ul></div>
+      <div class="glass"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg>Backend and database</h3><ul class="chips"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>PostgreSQL</li></ul></div>
+      <div class="glass"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a4 4 0 0 1 5-4l-2.500 3 1.500 1.500 3-2.500a4 4 0 0 1-5 5L7 19a2 2 0 0 1-3-3l10-9z"/></svg>Testing and tools</h3><ul class="chips"><li>Playwright</li><li>Vitest</li><li>Git</li><li>GitHub</li><li>Maven</li><li>Vercel</li><li>Cloudflare</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="head"><h2>Get in touch</h2><p>For a job, a project or research. I usually answer by email or WhatsApp.</p></div>
+    <div class="side">
+      <aside class="glass reach">
+        <h3>Email</h3><p><a href="mailto:mortajanijul47@gmail.com">mortajanijul47@gmail.com</a></p><button class="btn line small" id="copy">Copy email</button>
+        <h3>Location</h3><p>Savar, Dhaka, Bangladesh</p>
+        <h3>Find me on</h3><p class="chips"><a href="https://wa.me/8801760698115">WhatsApp</a><a href="https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba">LinkedIn</a><a href="https://github.com/mortaja-nijul">GitHub</a><a href="https://www.facebook.com/mortaja29.Mj">Facebook</a></p>
+      </aside>
+      <form class="glass" id="form">
+        <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+        <label for="f-topic">About<select id="f-topic" name="subject"><option>Job opportunity</option><option>Project</option><option>Research</option><option>Something else</option></select></label>
+        <label class="full" for="f-msg">Message<textarea id="f-msg" name="message" rows="6" required></textarea></label>
+        <div class="full send"><small id="status" aria-live="polite">Opens your email app with the message ready. Nothing is stored here.</small><button class="btn">Write the email<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2027 Khandokar Mortaja Nijul</span><span><a href="https://github.com/mortaja-nijul">GitHub</a> <a href="https://www.linkedin.com/in/mortaja-nijul-9a5a9b1ba">LinkedIn</a></span></div></footer>
+<a class="totop" href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+
+<dialog id="dlg" aria-labelledby="d-title"><button class="icon close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="d-body"></div></dialog>
+<dialog id="palette" aria-label="Search"><input id="q" type="search" placeholder="Search projects and sections" aria-label="Search projects and sections" autocomplete="off"><div id="hits"></div></dialog>
+</body>
+</html>

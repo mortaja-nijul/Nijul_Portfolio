@@ -2,60 +2,69 @@
 
 # Mortaja Nijul: Portfolio
 
-**My projects, research and contact details in one place**
+**My projects, research and contact details on one page**
 
-A five-page website in plain HTML, CSS and JavaScript. No framework, no template and no build step.
+A portfolio in plain HTML, CSS and JavaScript, in English and Bangla. No framework, no template and no build step.
 
-<a href="https://nijul.vercel.app"><img src="https://img.shields.io/badge/Live%20site-nijul.vercel.app-176B52?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
+<a href="https://nijul.vercel.app"><img src="https://img.shields.io/badge/Live%20site-Vercel-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Live site"></a>
 
-<img src="https://img.shields.io/badge/HTML5-C2410C?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/HTML-C2410C?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
 <img src="https://img.shields.io/badge/CSS-1D4ED8?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/JavaScript-A16207?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
 
 </div>
 
 ---
 
-<p align="center"><img src="docs/home.png" width="100%" alt="Home page with my name, photo and two buttons"></p>
+<p align="center"><a href="https://nijul.vercel.app"><img src="docs/home.png" width="100%" alt="Home page: my name, photo, a stats bar and three cards on a dark aqua background"></a></p>
 
-| Projects | Dark colours |
+| Projects with filters | Light mode |
 |---|---|
-| ![Projects page with filters](docs/projects.png) | ![Home page in dark colours](docs/dark.png) |
+| ![Project cards in browser frames](docs/work.png) | ![Home page in light colours](docs/light.png) |
 
-<p align="center"><img src="docs/phone.png" width="26%" alt="Projects page on a phone"></p>
+<p align="center">
+  <img src="docs/bangla.png" width="68%" alt="Home page in Bangla">
+  <img src="docs/phone.png" width="21%" alt="Home page on a phone">
+</p>
 
-## Pages
+## Sections
 
-| Page | What is there |
+| Section | What is there |
 |---|---|
-| [Home](index.html) | Who I am, my main project and what I work on |
-| [About](about.html) | Background, interests and education |
-| [Projects](projects.html) | Projects with pictures, live demos and code, and filters |
-| [Research](research.html) | My final-year research on Bangla sentiment |
-| [Contact](contact.html) | A form and my links |
+| **About** | Who I am and what I work on |
+| **Journey** | Education, research, a certificate and a contest |
+| **Work** | Seven projects with pictures, live demos and code |
+| **Research** | Results of my final-year research on Bangla sentiment |
+| **Skills** | Languages and tools I used in the projects |
+| **Contact** | My links and a form |
 
 ## Features
 
 | | |
 |---|---|
-| **Every screen size** | A menu button appears on a phone |
-| **Light and dark** | One button, and the choice is kept |
-| **Project filters** | Applications, graphics, networks or databases |
-| **Download CV** | A button on the home page saves my one-page CV |
-| **Contact form** | It checks what you wrote, then opens a ready email. Nothing is stored |
-| **Keyboard and screen readers** | A skip link and a name for every control |
+| **English and Bangla** | One button changes the whole page |
+| **Light and dark** | And five colour sets to choose from |
+| **Project details** | Why I made it, what it does and how it is tested |
+| **Filters and search** | Press `Ctrl` + `K` to jump to any project or section |
+| **Every screen size** | Computer, tablet and phone |
+| **Remembers you** | Language and colours are kept in the browser |
+| **Contact form** | Opens a ready email. Nothing is stored |
+| **Easy to use for everyone** | Keyboard support, a skip link, and no motion for people who turn it off |
 
 ## Project structure
 
 ```
 .
-├── index.html, about.html, projects.html, research.html, contact.html
+├── index.html              # the whole page
+├── about.html, projects.html, research.html, contact.html
+│                           # old addresses, they open the right section
 ├── assets/
-│   ├── style.css           # all colours, sizes and layouts
-│   ├── main.js             # menu, theme, filters and the form
+│   ├── style.css           # colours, sizes and layouts
+│   ├── main.js             # language, colours, filters, search and the form
+│   ├── bangla.js           # all Bangla text
 │   ├── projects/           # pictures of the projects
-│   ├── Nijul_CV.pdf        # my CV, opened by the button on the home page
-│   └── profile.jpg
+│   ├── portrait.webp, avatar.webp
+│   └── Nijul_CV.pdf
 └── docs/                   # pictures for this page
 ```
 
@@ -77,6 +86,6 @@ You can also just open `index.html`. Vercel puts every change on `main` online.
 
 ## License
 
-The code (HTML, CSS and JavaScript) is under the [MIT License](LICENSE) © 2026 Khandokar Mortaja Nijul.
+The code (HTML, CSS and JavaScript) is under the [MIT License](LICENSE) © 2026–2027 Khandokar Mortaja Nijul.
 
 My photo, my biography, the text about my research and the pictures of my projects are not included. Please do not reuse them without asking me.
