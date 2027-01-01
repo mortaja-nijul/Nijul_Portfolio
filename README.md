@@ -63,6 +63,7 @@ A portfolio in plain HTML, CSS and JavaScript, in English and Bangla. No framewo
 │   ├── main.js             # language, colours, filters, search and the form
 │   ├── bangla.js           # all Bangla text
 │   ├── projects/           # pictures of the projects
+│   ├── fonts/              # Inter, Sora and Hind Siliguri (SIL Open Font License)
 │   ├── portrait.webp, avatar.webp
 │   └── Nijul_CV.pdf
 └── docs/                   # pictures for this page
